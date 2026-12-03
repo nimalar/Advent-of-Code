@@ -1,2 +1,2 @@
-# AoC2018
+# AoC
 Advent of Code with rust
